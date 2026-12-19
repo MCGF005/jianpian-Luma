@@ -1,0 +1,6 @@
+requests==2.34.2
+pyinstaller==6.22.3
+
+pillow==13.0.0
+pystray==0.19.5
+pycryptodome==4.8.0

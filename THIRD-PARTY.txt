@@ -1,0 +1,18 @@
+FFmpeg 9.0.2 essentials by Gyan, GPL v3 or later, unmodified external binary from imageio-ffmpeg 0.8.2 Windows x64 wheel.
+https://ffmpeg.org/releases/ffmpeg-9.0.2.tar.xz
+https://www.gyan.dev/ffmpeg/builds/
+https://github.com/GyanD/codexffmpeg
+https://www.gnu.org/licenses/gpl-3.0.html
+https://pypi.org/project/imageio-ffmpeg/0.8.2/
+
+Python 3.11.7 https://docs.python.org/3.11/license.html
+Tcl/Tk 8.6 https://www.tcl.tk/software/tcltk/license.html
+Pystray 0.19.5 https://pypi.org/project/pystray/0.19.5/
+
+PyCryptodome 4.8.0 https://pypi.org/project/pycryptodome/4.8.0/
+HLS specification: RFC 8216 https://www.rfc-editor.org/rfc/rfc8216
+
+FFmpeg source identified by the release build distributor for 9.0.2 essentials
+https://github.com/FFmpeg/FFmpeg/tree/74e4393595
+GPLv3 text included in licenses/pystray/COPYING.
+Python license included in licenses/python-LICENSE.txt.
