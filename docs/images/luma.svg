@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 196" width="960" height="196" role="img" aria-label="映存 Luma">
+  <defs>
+    <linearGradient id="sky" x2="1" y2=".15"><stop stop-color="#0b2434"/><stop offset=".46" stop-color="#102f43"/><stop offset="1" stop-color="#21787c"/></linearGradient>
+    <linearGradient id="sun" x2="0" y2="1"><stop stop-color="#fff6cf"/><stop offset="1" stop-color="#ffb485"/></linearGradient>
+    <clipPath id="frame"><rect width="960" height="196" rx="20"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="960" height="196" fill="url(#sky)"/>
+    <g fill="#d6fffa"><circle cx="485" cy="62" r="1"/><circle cx="617" cy="31" r="1.7"/><circle cx="550" cy="82" r="1.5"/><circle cx="690" cy="51" r="1"/><circle cx="907" cy="25" r="1.2"/><circle cx="751" cy="18" r="1"/></g>
+    <circle cx="798" cy="90" r="75" fill="#fff7d9" opacity=".08"/><circle cx="798" cy="90" r="57" fill="#fff7d9" opacity=".13"/><circle cx="798" cy="90" r="42" fill="url(#sun)"/>
+    <path d="M445 164 554 125 609 130 694 73 756 106 782 102 817 114 928 60 970 79V210H445Z" fill="#318c8e"/>
+    <path d="M430 163 521 133 578 142 656 102 756 143 832 124 926 84 970 102V210H430Z" fill="#155564"/>
+    <path d="M400 175 518 150 573 155 650 132 722 149 838 146 969 125V200H400Z" fill="#42d4b8" opacity=".55"/>
+    <path d="M385 196 510 155 554 165 625 143 688 160 731 162 639 174 772 182 864 149 911 130 966 102V210H385Z" fill="#0a3547"/>
+    <path stroke="#e3fbee" stroke-linecap="round" opacity=".72" d="M763 150h64m-81 4h38m19 2h14m-60 7h35m-21 5h14"/>
+    <circle cx="87" cy="98" r="44" fill="#42d4b8"/><path d="M76 77 109 98 76 119Z" fill="#0b293a"/>
+    <g font-family="Segoe UI,Arial,sans-serif"><text x="160" y="108" font-size="58" font-weight="700" fill="white">映存 <tspan font-weight="500">Luma</tspan></text><text x="164" y="145" letter-spacing="4" fill="#85e8d6" font-size="15">JIANPIAN  /  WINDOWS</text></g>
+  </g>
+</svg>
